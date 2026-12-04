@@ -1,0 +1,235 @@
+{
+  "old_new": "new",
+  "id": "AlphaDIA_20261204_215355_632252",
+  "software_name": "AlphaDIA",
+  "software_version": "2.7.0",
+  "search_engine": "AlphaDIA",
+  "search_engine_version": "nan",
+  "ident_fdr_psm": "0.01",
+  "ident_fdr_peptide": "nan",
+  "ident_fdr_protein": "0.01",
+  "enable_match_between_runs": false,
+  "precursor_mass_tolerance": "[-5 ppm, 5 ppm]",
+  "fragment_mass_tolerance": "[-10 ppm, 10 ppm]",
+  "enzyme": "no-cleave ",
+  "allowed_miscleavages": "1",
+  "min_peptide_length": "6",
+  "max_peptide_length": "30",
+  "is_temporary": false,
+  "intermediate_hash": "01f66b922f90d6a85efb7420f81094ac6051c4f2",
+  "results": {
+    "nr_id_features": 95452,
+    "reported_fdr_parsed_from_input": 0.00999847619940689,
+    "combined_FDP": 0.015107069521853917,
+    "lower_bound_FDP": 0.007553534760926958,
+    "paired_FDP": 0.013839416670158823,
+    "category_combined": "inconclusive",
+    "category_paired": "inconclusive",
+    "fdp_curve": {
+      "0.00099985": {
+        "lower_bound_FDP": 0.0025680914635652025,
+        "combined_FDP": 0.005136182927130405,
+        "paired_FDP": 0.004667012371286762,
+        "nr_id_features": 80994,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.001": {
+        "lower_bound_FDP": 0.0025680914635652025,
+        "combined_FDP": 0.005136182927130405,
+        "paired_FDP": 0.004667012371286762,
+        "nr_id_features": 80994,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.0019997": {
+        "lower_bound_FDP": 0.004758174151478145,
+        "combined_FDP": 0.00951634830295629,
+        "paired_FDP": 0.008675315099426255,
+        "nr_id_features": 86798,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00299954": {
+        "lower_bound_FDP": 0.0069191591406602354,
+        "combined_FDP": 0.013838318281320471,
+        "paired_FDP": 0.012650290956692003,
+        "nr_id_features": 90907,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00399939": {
+        "lower_bound_FDP": 0.00756372437788367,
+        "combined_FDP": 0.01512744875576734,
+        "paired_FDP": 0.013830810290987282,
+        "nr_id_features": 92547,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00499924": {
+        "lower_bound_FDP": 0.007567324570792482,
+        "combined_FDP": 0.015134649141584964,
+        "paired_FDP": 0.013850237616132209,
+        "nr_id_features": 93428,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00599909": {
+        "lower_bound_FDP": 0.007590011799598176,
+        "combined_FDP": 0.015180023599196351,
+        "paired_FDP": 0.013915021632596655,
+        "nr_id_features": 94071,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00699893": {
+        "lower_bound_FDP": 0.0075942931587811005,
+        "combined_FDP": 0.015188586317562201,
+        "paired_FDP": 0.01391757491023482,
+        "nr_id_features": 94413,
+        "category_combined": "invalid",
+        "category_paired": "invalid"
+      },
+      "0.00799878": {
+        "lower_bound_FDP": 0.007586228726378763,
+        "combined_FDP": 0.015172457452757526,
+        "paired_FDP": 0.013906327484516286,
+        "nr_id_features": 94777,
+        "category_combined": "inconclusive",
+        "category_paired": "inconclusive"
+      },
+      "0.00899863": {
+        "lower_bound_FDP": 0.007567874373285403,
+        "combined_FDP": 0.015135748746570806,
+        "paired_FDP": 0.013863925414393677,
+        "nr_id_features": 95139,
+        "category_combined": "inconclusive",
+        "category_paired": "inconclusive"
+      },
+      "0.00999848": {
+        "lower_bound_FDP": 0.007553534760926958,
+        "combined_FDP": 0.015107069521853917,
+        "paired_FDP": 0.013839416670158823,
+        "nr_id_features": 95452,
+        "category_combined": "inconclusive",
+        "category_paired": "inconclusive"
+      }
+    }
+  },
+  "nr_id_features": 95452,
+  "lower_bound_FDP": 0.007553534760926958,
+  "combined_FDP": 0.015107069521853917,
+  "category_combined": "inconclusive",
+  "category_paired": "inconclusive",
+  "paired_FDP": 0.013839416670158823,
+  "reported_fdr_parsed_from_input": 0.00999847619940689,
+  "fdp_curve": {
+    "0.00099985": {
+      "lower_bound_FDP": 0.0025680914635652025,
+      "combined_FDP": 0.005136182927130405,
+      "paired_FDP": 0.004667012371286762,
+      "nr_id_features": 80994,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.001": {
+      "lower_bound_FDP": 0.0025680914635652025,
+      "combined_FDP": 0.005136182927130405,
+      "paired_FDP": 0.004667012371286762,
+      "nr_id_features": 80994,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.0019997": {
+      "lower_bound_FDP": 0.004758174151478145,
+      "combined_FDP": 0.00951634830295629,
+      "paired_FDP": 0.008675315099426255,
+      "nr_id_features": 86798,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00299954": {
+      "lower_bound_FDP": 0.0069191591406602354,
+      "combined_FDP": 0.013838318281320471,
+      "paired_FDP": 0.012650290956692003,
+      "nr_id_features": 90907,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00399939": {
+      "lower_bound_FDP": 0.00756372437788367,
+      "combined_FDP": 0.01512744875576734,
+      "paired_FDP": 0.013830810290987282,
+      "nr_id_features": 92547,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00499924": {
+      "lower_bound_FDP": 0.007567324570792482,
+      "combined_FDP": 0.015134649141584964,
+      "paired_FDP": 0.013850237616132209,
+      "nr_id_features": 93428,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00599909": {
+      "lower_bound_FDP": 0.007590011799598176,
+      "combined_FDP": 0.015180023599196351,
+      "paired_FDP": 0.013915021632596655,
+      "nr_id_features": 94071,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00699893": {
+      "lower_bound_FDP": 0.0075942931587811005,
+      "combined_FDP": 0.015188586317562201,
+      "paired_FDP": 0.01391757491023482,
+      "nr_id_features": 94413,
+      "category_combined": "invalid",
+      "category_paired": "invalid"
+    },
+    "0.00799878": {
+      "lower_bound_FDP": 0.007586228726378763,
+      "combined_FDP": 0.015172457452757526,
+      "paired_FDP": 0.013906327484516286,
+      "nr_id_features": 94777,
+      "category_combined": "inconclusive",
+      "category_paired": "inconclusive"
+    },
+    "0.00899863": {
+      "lower_bound_FDP": 0.007567874373285403,
+      "combined_FDP": 0.015135748746570806,
+      "paired_FDP": 0.013863925414393677,
+      "nr_id_features": 95139,
+      "category_combined": "inconclusive",
+      "category_paired": "inconclusive"
+    },
+    "0.00999848": {
+      "lower_bound_FDP": 0.007553534760926958,
+      "combined_FDP": 0.015107069521853917,
+      "paired_FDP": 0.013839416670158823,
+      "nr_id_features": 95452,
+      "category_combined": "inconclusive",
+      "category_paired": "inconclusive"
+    }
+  },
+  "comments": "",
+  "proteobench_version": "0.19.3.dev0+g9a8860363.d20261118",
+  "fixed_mods": "C[Carbamidomethyl]",
+  "variable_mods": "nan",
+  "max_mods": "0",
+  "min_precursor_charge": "1",
+  "max_precursor_charge": "5",
+  "min_precursor_mz": "400",
+  "max_precursor_mz": "1000",
+  "min_fragment_mz": "100",
+  "max_fragment_mz": "1700",
+  "quantification_method": "DirectLFQ",
+  "protein_inference": "heuristic",
+  "abundance_normalization_ions": "varmodel_directlfq",
+  "predictors_library": "AlphaPeptDeep",
+  "scan_window": "nan",
+  "postprocessing_performed": false,
+  "postprocessing_description": "nan",
+  "submission_comments": "\n\n ### No parameter changes detected. \n\n\n### Automated submission checks\n0 item(s) to review and 1 note(s) were flagged for reviewer attention (these do not block submission).\n- Could not re-standardize the results for validation (ValueError: too many values to unpack (expected 2)); protein/charge/length checks were skipped.\n\nDataset URL: https://proteobench.cubimed.rub.de/datasets/01f66b922f90d6a85efb7420f81094ac6051c4f2/"
+}
