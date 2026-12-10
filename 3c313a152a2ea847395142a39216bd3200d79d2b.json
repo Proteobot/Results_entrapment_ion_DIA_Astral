@@ -1,20 +1,19 @@
 {
-  "old_new": "new",
   "id": "DIA-NN_20260730_143657",
   "software_name": "DIA-NN",
   "software_version": "2.3.2 Academia ",
   "search_engine": "DIA-NN",
   "search_engine_version": "2.3.2 Academia ",
-  "ident_fdr_psm": "0.01",
-  "ident_fdr_peptide": "nan",
-  "ident_fdr_protein": "nan",
+  "ident_fdr_psm": 0.01,
+  "ident_fdr_peptide": NaN,
+  "ident_fdr_protein": NaN,
   "enable_match_between_runs": true,
   "precursor_mass_tolerance": "[-2.7 ppm, 2.7 ppm]",
   "fragment_mass_tolerance": "[-8 ppm, 8 ppm]",
   "enzyme": "No digestion",
-  "allowed_miscleavages": "0",
-  "min_peptide_length": "7",
-  "max_peptide_length": "30",
+  "allowed_miscleavages": 0,
+  "min_peptide_length": 7,
+  "max_peptide_length": 30,
   "is_temporary": false,
   "intermediate_hash": "3c313a152a2ea847395142a39216bd3200d79d2b",
   "results": {
@@ -22,7 +21,7 @@
     "reported_fdr_parsed_from_input": 0.009996136650443077,
     "combined_FDP": 0.009968790369599762,
     "lower_bound_FDP": 0.004984395184799881,
-    "paired_FDP": 0.0092942965257851,
+    "paired_FDP": 0.009305728624832806,
     "category_combined": "valid",
     "category_paired": "valid",
     "fdp_curve": {
@@ -93,7 +92,7 @@
       "0.00799691": {
         "lower_bound_FDP": 0.00410486820903071,
         "combined_FDP": 0.00820973641806142,
-        "paired_FDP": 0.007645170016819374,
+        "paired_FDP": 0.007668693616871126,
         "nr_id_features": 85021,
         "category_combined": "inconclusive",
         "category_paired": "valid"
@@ -101,7 +100,7 @@
       "0.00899652": {
         "lower_bound_FDP": 0.004554965953363623,
         "combined_FDP": 0.009109931906727245,
-        "paired_FDP": 0.008555012196672793,
+        "paired_FDP": 0.008566573023965594,
         "nr_id_features": 86499,
         "category_combined": "inconclusive",
         "category_paired": "valid"
@@ -109,7 +108,7 @@
       "0.00999614": {
         "lower_bound_FDP": 0.004984395184799881,
         "combined_FDP": 0.009968790369599762,
-        "paired_FDP": 0.0092942965257851,
+        "paired_FDP": 0.009305728624832806,
         "nr_id_features": 87473,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -121,7 +120,7 @@
   "combined_FDP": 0.009968790369599762,
   "category_combined": "valid",
   "category_paired": "valid",
-  "paired_FDP": 0.0092942965257851,
+  "paired_FDP": 0.009305728624832806,
   "reported_fdr_parsed_from_input": 0.009996136650443077,
   "fdp_curve": {
     "0.00099961": {
@@ -191,7 +190,7 @@
     "0.00799691": {
       "lower_bound_FDP": 0.00410486820903071,
       "combined_FDP": 0.00820973641806142,
-      "paired_FDP": 0.007645170016819374,
+      "paired_FDP": 0.007668693616871126,
       "nr_id_features": 85021,
       "category_combined": "inconclusive",
       "category_paired": "valid"
@@ -199,7 +198,7 @@
     "0.00899652": {
       "lower_bound_FDP": 0.004554965953363623,
       "combined_FDP": 0.009109931906727245,
-      "paired_FDP": 0.008555012196672793,
+      "paired_FDP": 0.008566573023965594,
       "nr_id_features": 86499,
       "category_combined": "inconclusive",
       "category_paired": "valid"
@@ -207,29 +206,30 @@
     "0.00999614": {
       "lower_bound_FDP": 0.004984395184799881,
       "combined_FDP": 0.009968790369599762,
-      "paired_FDP": 0.0092942965257851,
+      "paired_FDP": 0.009305728624832806,
       "nr_id_features": 87473,
       "category_combined": "valid",
       "category_paired": "valid"
     }
   },
   "comments": "",
-  "proteobench_version": "0.17.3",
+  "proteobench_version": "0.19.5",
+  "old_new": "new",
   "fixed_mods": "C[Carbamidomethyl]",
   "variable_mods": "M[Oxidation]",
-  "max_mods": "1",
-  "min_precursor_charge": "2",
-  "max_precursor_charge": "4",
-  "min_precursor_mz": "380",
-  "max_precursor_mz": "980",
-  "min_fragment_mz": "200",
-  "max_fragment_mz": "1800",
+  "max_mods": 1,
+  "min_precursor_charge": 2,
+  "max_precursor_charge": 4,
+  "min_precursor_mz": 380,
+  "max_precursor_mz": 980,
+  "min_fragment_mz": 200,
+  "max_fragment_mz": 1800,
   "quantification_method": "QuantUMS high-precision",
   "protein_inference": "1",
   "abundance_normalization_ions": "RT-dependent normalization",
   "predictors_library": "User defined speclib",
-  "scan_window": "6",
+  "scan_window": 6,
   "postprocessing_performed": false,
-  "postprocessing_description": "nan",
+  "postprocessing_description": NaN,
   "submission_comments": "\n\n ### No parameter changes detected. \n\n\n### Automated submission checks\n0 item(s) to review and 1 note(s) were flagged for reviewer attention (these do not block submission).\n- Could not re-standardize the results for validation (ValueError: too many values to unpack (expected 2)); protein/charge/length checks were skipped.\n\nDataset URL: https://proteobench.cubimed.rub.de/datasets/3c313a152a2ea847395142a39216bd3200d79d2b/"
 }

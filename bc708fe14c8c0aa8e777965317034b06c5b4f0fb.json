@@ -1,20 +1,19 @@
 {
-  "old_new": "new",
   "id": "DIA-NN_20260727_113552",
   "software_name": "DIA-NN",
   "software_version": "2.6.0 Academia ",
   "search_engine": "DIA-NN",
   "search_engine_version": "2.6.0 Academia ",
-  "ident_fdr_psm": "0.01",
-  "ident_fdr_peptide": "nan",
-  "ident_fdr_protein": "nan",
+  "ident_fdr_psm": 0.01,
+  "ident_fdr_peptide": NaN,
+  "ident_fdr_protein": NaN,
   "enable_match_between_runs": true,
   "precursor_mass_tolerance": "[-2.2 ppm, 2.2 ppm]",
   "fragment_mass_tolerance": "[-6 ppm, 6 ppm]",
   "enzyme": "No digestion",
-  "allowed_miscleavages": "0",
-  "min_peptide_length": "7",
-  "max_peptide_length": "30",
+  "allowed_miscleavages": 0,
+  "min_peptide_length": 7,
+  "max_peptide_length": 30,
   "is_temporary": false,
   "intermediate_hash": "bc708fe14c8c0aa8e777965317034b06c5b4f0fb",
   "results": {
@@ -22,7 +21,7 @@
     "reported_fdr_parsed_from_input": 0.04997434467077255,
     "combined_FDP": 0.015693112467306015,
     "lower_bound_FDP": 0.007846556233653008,
-    "paired_FDP": 0.014637727710732804,
+    "paired_FDP": 0.014683614004496857,
     "category_combined": "valid",
     "category_paired": "valid",
     "fdp_curve": {
@@ -45,7 +44,7 @@
       "0.00999487": {
         "lower_bound_FDP": 0.00468236939745611,
         "combined_FDP": 0.00936473879491222,
-        "paired_FDP": 0.008736471508671274,
+        "paired_FDP": 0.008712763309190484,
         "nr_id_features": 84359,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -53,7 +52,7 @@
       "0.01": {
         "lower_bound_FDP": 0.004694167852062589,
         "combined_FDP": 0.009388335704125178,
-        "paired_FDP": 0.008760075865339024,
+        "paired_FDP": 0.008736367946894263,
         "nr_id_features": 84360,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -61,7 +60,7 @@
       "0.0149923": {
         "lower_bound_FDP": 0.005910055253771012,
         "combined_FDP": 0.011820110507542024,
-        "paired_FDP": 0.01101578346117082,
+        "paired_FDP": 0.011004126547455296,
         "nr_id_features": 85786,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -77,7 +76,7 @@
       "0.02498717": {
         "lower_bound_FDP": 0.006750820733342581,
         "combined_FDP": 0.013501641466685163,
-        "paired_FDP": 0.012507513755953206,
+        "paired_FDP": 0.012542192629583391,
         "nr_id_features": 86508,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -85,7 +84,7 @@
       "0.02998461": {
         "lower_bound_FDP": 0.007068889965174473,
         "combined_FDP": 0.014137779930348947,
-        "paired_FDP": 0.013122996379067784,
+        "paired_FDP": 0.013157591272861459,
         "nr_id_features": 86718,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -93,7 +92,7 @@
       "0.03498204": {
         "lower_bound_FDP": 0.007365719481177134,
         "combined_FDP": 0.014731438962354269,
-        "paired_FDP": 0.013695634660313734,
+        "paired_FDP": 0.013730161470381752,
         "nr_id_features": 86889,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -101,7 +100,7 @@
       "0.03997948": {
         "lower_bound_FDP": 0.0075523317968112375,
         "combined_FDP": 0.015104663593622475,
-        "paired_FDP": 0.014058602416286368,
+        "paired_FDP": 0.01409308794960514,
         "nr_id_features": 86993,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -109,7 +108,7 @@
       "0.04497691": {
         "lower_bound_FDP": 0.007761817826920648,
         "combined_FDP": 0.015523635653841296,
-        "paired_FDP": 0.014467293582721918,
+        "paired_FDP": 0.014513221498857544,
         "nr_id_features": 87093,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -117,7 +116,7 @@
       "0.04997434": {
         "lower_bound_FDP": 0.007846556233653008,
         "combined_FDP": 0.015693112467306015,
-        "paired_FDP": 0.014637727710732804,
+        "paired_FDP": 0.014683614004496857,
         "nr_id_features": 87172,
         "category_combined": "valid",
         "category_paired": "valid"
@@ -129,7 +128,7 @@
   "combined_FDP": 0.015693112467306015,
   "category_combined": "valid",
   "category_paired": "valid",
-  "paired_FDP": 0.014637727710732804,
+  "paired_FDP": 0.014683614004496857,
   "reported_fdr_parsed_from_input": 0.04997434467077255,
   "fdp_curve": {
     "0.001": {
@@ -151,7 +150,7 @@
     "0.00999487": {
       "lower_bound_FDP": 0.00468236939745611,
       "combined_FDP": 0.00936473879491222,
-      "paired_FDP": 0.008736471508671274,
+      "paired_FDP": 0.008712763309190484,
       "nr_id_features": 84359,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -159,7 +158,7 @@
     "0.01": {
       "lower_bound_FDP": 0.004694167852062589,
       "combined_FDP": 0.009388335704125178,
-      "paired_FDP": 0.008760075865339024,
+      "paired_FDP": 0.008736367946894263,
       "nr_id_features": 84360,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -167,7 +166,7 @@
     "0.0149923": {
       "lower_bound_FDP": 0.005910055253771012,
       "combined_FDP": 0.011820110507542024,
-      "paired_FDP": 0.01101578346117082,
+      "paired_FDP": 0.011004126547455296,
       "nr_id_features": 85786,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -183,7 +182,7 @@
     "0.02498717": {
       "lower_bound_FDP": 0.006750820733342581,
       "combined_FDP": 0.013501641466685163,
-      "paired_FDP": 0.012507513755953206,
+      "paired_FDP": 0.012542192629583391,
       "nr_id_features": 86508,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -191,7 +190,7 @@
     "0.02998461": {
       "lower_bound_FDP": 0.007068889965174473,
       "combined_FDP": 0.014137779930348947,
-      "paired_FDP": 0.013122996379067784,
+      "paired_FDP": 0.013157591272861459,
       "nr_id_features": 86718,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -199,7 +198,7 @@
     "0.03498204": {
       "lower_bound_FDP": 0.007365719481177134,
       "combined_FDP": 0.014731438962354269,
-      "paired_FDP": 0.013695634660313734,
+      "paired_FDP": 0.013730161470381752,
       "nr_id_features": 86889,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -207,7 +206,7 @@
     "0.03997948": {
       "lower_bound_FDP": 0.0075523317968112375,
       "combined_FDP": 0.015104663593622475,
-      "paired_FDP": 0.014058602416286368,
+      "paired_FDP": 0.01409308794960514,
       "nr_id_features": 86993,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -215,7 +214,7 @@
     "0.04497691": {
       "lower_bound_FDP": 0.007761817826920648,
       "combined_FDP": 0.015523635653841296,
-      "paired_FDP": 0.014467293582721918,
+      "paired_FDP": 0.014513221498857544,
       "nr_id_features": 87093,
       "category_combined": "valid",
       "category_paired": "valid"
@@ -223,29 +222,30 @@
     "0.04997434": {
       "lower_bound_FDP": 0.007846556233653008,
       "combined_FDP": 0.015693112467306015,
-      "paired_FDP": 0.014637727710732804,
+      "paired_FDP": 0.014683614004496857,
       "nr_id_features": 87172,
       "category_combined": "valid",
       "category_paired": "valid"
     }
   },
   "comments": "",
-  "proteobench_version": "0.17.2",
+  "proteobench_version": "0.19.5",
+  "old_new": "new",
   "fixed_mods": "C[Carbamidomethyl]",
-  "variable_mods": "nan",
-  "max_mods": "nan",
-  "min_precursor_charge": "2",
-  "max_precursor_charge": "4",
-  "min_precursor_mz": "380",
-  "max_precursor_mz": "980",
-  "min_fragment_mz": "200",
-  "max_fragment_mz": "1800",
+  "variable_mods": NaN,
+  "max_mods": NaN,
+  "min_precursor_charge": 2,
+  "max_precursor_charge": 4,
+  "min_precursor_mz": 380,
+  "max_precursor_mz": 980,
+  "min_fragment_mz": 200,
+  "max_fragment_mz": 1800,
   "quantification_method": "QuantUMS high-precision",
   "protein_inference": "1",
   "abundance_normalization_ions": "RT-dependent normalization",
   "predictors_library": "User defined speclib",
-  "scan_window": "6",
+  "scan_window": 6,
   "postprocessing_performed": false,
-  "postprocessing_description": "nan",
+  "postprocessing_description": NaN,
   "submission_comments": "\n\n ### No parameter changes detected. \n\n\n### Automated submission checks\n0 item(s) to review and 1 note(s) were flagged for reviewer attention (these do not block submission).\n- Could not re-standardize the results for validation (ValueError: Columns {'Stripped.Sequence', 'Precursor.Charge', 'Protein.Group', 'Run', 'Lib.Q.Value', 'Protein.Ids', 'Modified.Sequence'} not found in input dataframe. Please check input file and selected software tool.); protein/charge/length checks were skipped.\n\nDataset URL: https://proteobench.cubimed.rub.de/datasets/bc708fe14c8c0aa8e777965317034b06c5b4f0fb/"
 }
